@@ -433,7 +433,7 @@ The first version had two interactive dashboards:
 | Python | Core programming |
 | pandas & NumPy | Data manipulation |
 | scikit-learn + joblib | ML models, evaluation, and loading saved artifacts |
-| Streamlit | Fleet Workbench UI (interactive product journey) |
+| Streamlit | Fleet Workbench UI |
 | Plotly | Interactive charts (fleet + deep dive visuals) |
 | xAI Grok (via API) | AI Advisor chat |
 | python-dotenv | Load `XAI_API_KEY` from `.env` |
